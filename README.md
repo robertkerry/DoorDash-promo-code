@@ -2,7 +2,7 @@
 
 Truth-first, US-only DoorDash savings site. Every offer carries its verification status and expiry.
 
-Draft only. Not live yet. GitHub Pages is not enabled yet on purpose.
+Live since Dec 11, 2026. GitHub Pages enabled, custom domain doordashpromocodes.us, Cloudflare DNS.
 
 ## Pages
 
