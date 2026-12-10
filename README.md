@@ -8,6 +8,10 @@ Draft only. Not live yet. GitHub Pages is not enabled yet on purpose.
 
 - `/` — Homepage: DoorDash Promo Codes (Dec 2026) - Verified Codes and Offers
 - `/doordash-promo-codes-new-users/` — DoorDash Promo Code for New Users - 50% Off up to $10 (Dec 2026)
+- `/about/` — About DoorDash Promo Codes
+- `/contact/` — Contact DoorDash Promo Codes
+- `/disclaimer/` — Disclaimer
+- `/privacy-policy/` — Privacy Policy
 
 ## Status
 
